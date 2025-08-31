@@ -1,0 +1,41 @@
+$primary: #f3c677;
+$background: #181818;
+$text: #ffffff;
+$secondary: #dddcf9;
+
+$foreground-level-of-change: 10%;
+
+:root {
+  --primary-color: #{$primary};
+  --background-color: #{$background};
+  --text-color: #{$text};
+  --secondary-color: #{$secondary};
+
+  --foreground-level-of-change: 10%;
+
+  --page-gutter: 16px;
+  --header-height: calc(var(--page-gutter) * 4);
+
+  --tab-header-height: calc(1rem + (8px * 4));
+
+  --foreground-element-1: color-mix(
+    in srgb,
+    var(--background-color),
+    var(--text-color) calc(var(--foreground-level-of-change) * 1)
+  );
+  --foreground-element-2: color-mix(
+    in srgb,
+    var(--background-color),
+    var(--text-color) calc(var(--foreground-level-of-change) * 2)
+  );
+  --foreground-element-3: color-mix(
+    in srgb,
+    var(--background-color),
+    var(--text-color) calc(var(--foreground-level-of-change) * 3)
+  );
+  --foreground-element-4: color-mix(
+    in srgb,
+    var(--background-color),
+    var(--text-color) calc(var(--foreground-level-of-change) * 4)
+  );
+}

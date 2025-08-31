@@ -1,0 +1,12 @@
+@import "../variables.scss";
+
+#HomePage {
+  .tabSwitcher {
+    position: absolute;
+    top: var(--header-height);
+    .tabContent {
+      height: calc(100vh - var(--header-height));
+      overflow: auto;
+    }
+  }
+}

@@ -1,0 +1,103 @@
+@import "../variables.scss";
+
+#BudgetContainer {
+  padding: calc(var(--page-gutter) / 2) var(--page-gutter);
+  background-color: var(--foreground-element-2);
+  border: 1px solid var(--foreground-element-3);
+  border-radius: 8px;
+  margin: calc(var(--page-gutter) / 2) 0;
+  .header {
+    border-bottom: 1px solid var(--foreground-element-3);
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    text-align: center;
+    align-items: center;
+    flex: 1;
+    .left {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      .dropdown {
+        cursor: pointer;
+        border-radius: 4px;
+        transition: background-color 0.2s ease;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        &:hover {
+          background-color: var(--foreground-element-3);
+        }
+        .icon {
+          width: 32px;
+          height: 32px;
+          transform: rotate(0deg);
+          transition: transform 0.3s ease;
+
+          &.closed {
+            transform: rotate(180deg);
+            transition: transform 0.3s ease;
+          }
+        }
+      }
+    }
+    .right {
+      margin: 8px 0;
+      span {
+        background-color: var(--foreground-element-1);
+        font-weight: 900;
+        padding: 6px;
+        border-radius: 8px;
+      }
+    }
+  }
+  .content {
+    padding-top: calc(var(--page-gutter) / 2);
+    display: flex;
+    gap: calc(var(--page-gutter) / 2);
+    flex-flow: column;
+
+    .budgetItems {
+      padding: calc(var(--page-gutter) / 2) var(--page-gutter);
+      background-color: var(--foreground-element-1);
+      border-radius: 8px;
+
+      .budgetItem {
+        display: flex;
+        justify-content: space-between;
+        padding: 8px 0;
+        border-bottom: 1px solid var(--foreground-element-3);
+        align-items: center;
+        &:last-child {
+          border-bottom: none;
+        }
+        .itemName {
+          font-weight: 600;
+        }
+        .input {
+          font-weight: 700;
+          display: flex;
+          gap: 4px;
+          align-items: center;
+
+          .itemInput {
+            font-weight: 700;
+            border-radius: 16px;
+            border: none;
+            background-color: var(--background-color);
+            border-bottom: 1px solid var(--background-color);
+            background-color: var(--foreground-element-3);
+            padding: 8px;
+            width: 5rem;
+            font-size: 16px;
+            text-align: right;
+          }
+        }
+      }
+      .addItem {
+        margin-top: calc(var(--page-gutter) / 2);
+        text-align: center;
+      }
+    }
+  }
+}
